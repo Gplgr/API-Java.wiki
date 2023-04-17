@@ -44,3 +44,7 @@ DELETE /produto/{id}
 ![image](https://user-images.githubusercontent.com/81593335/232352781-ff837771-9e28-4654-aeed-372fbb5a384f.png)
 
 Exemplo de caminho: `localhost:8080/listar`
+
+Exemplo de json para entrada no Postman:
+
+![image](https://user-images.githubusercontent.com/81593335/232365563-03b6f785-8721-44d9-a67b-1fdc99b07aaf.png)
