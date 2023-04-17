@@ -40,3 +40,5 @@ DELETE /produto/{id}
 *Ao colocar o id no path da operação, facilita-se a leitura do programa para não ser necessária a criação de uma outra classe que interprete a entrada.
 
 **O objeto de entrada é o mesmo da classe da entidade Produto, que contém os atributos **produto**(String), **valor**(Double) e **quantidade**(Integer).
+
+![image](https://user-images.githubusercontent.com/81593335/232352781-ff837771-9e28-4654-aeed-372fbb5a384f.png)
